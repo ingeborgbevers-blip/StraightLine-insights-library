@@ -19,6 +19,9 @@ It is to make existing data, systems and reports easier to **understand, trust a
 | [August 2026](https://github.com/ingeborgbevers-blip/StraightLine-insights-library/blob/2026-08-reporting-clarity-what-needs-to-be-done-next/StraightLine%20Insight%20Note%20August%2026.pdf) | Where the report stops being trusted | Traceability, context and actionability |
 | [September 2026](https://github.com/ingeborgbevers-blip/StraightLine-insights-library/blob/2026-09-reporting-clarity-versions-of-reality-diverge/StraightLine%20Insight%20Note%20September%2026.pdf) | When the system says one thing and the operation says another | System data versus operational reality |
 | [October 2026](https://github.com/ingeborgbevers-blip/StraightLine-insights-library/blob/2026-10-reporting-clarity-from-the-figure-to-the-next-action/StraightLine%20Insight%20Note%20October%202026.pdf) | From the figure to the next action | Reporting, working practices and staff understanding |
+| [November 2026](https://github.com/ingeborgbevers-blip/StraightLine-insights-library/blob/2026-11-reporting-clarity-beyond-the-headline-through-to-the-outcome/StraightLine%20Insight%20Note%20November%2026.pdf) | Beyond the headline through to the outcome |
+| [December 2026](https://github.com/ingeborgbevers-blip/StraightLine-insights-library/blob/2026-12-reporting-clarity-the-true-cost-of-fulfilment/StraightLine_Insight_Note_December_2026.pdf) | The true cost of fulfilment |
+
 
 ---
 
@@ -227,6 +230,49 @@ For SMEs, the starting point can be one report, one recurring problem and one qu
 
 ---
 
+## November 2026
+
+### Beyond the headline, through to the outcome
+
+[**Read the November 2026 Insight Note →**](https://github.com/ingeborgbevers-blip/StraightLine-insights-library/blob/2026-11-reporting-clarity-beyond-the-headline-through-to-the-outcome/StraightLine%20Insight%20Note%20November%2026.pdf)
+
+November followed October’s question into the handover. When a report has been refreshed or an action marked complete, what can the next person safely assume?
+
+Two connected case studies follow the same fictional warehouse:
+
+- **Recurring stock discrepancies:** opposite differences in two bins offset each other at warehouse level. Following the source records revealed different issues to investigate, including receipt conversions, recorded transfer destinations and dispatches posted after the count.
+- **Reporting continuity:** the team reviewed whether someone providing cover could load the intended stock count, recognise an exception and pass it on. At the review point, 88 of 119 cases had a recorded next action, owner and deadline. Seven actions with deadlines were still open and overdue.
+
+A practical check is to pick one recurring exception or report handover. Confirm the source and what completion means, then check whether the next person knows what to do, who owns it and when to follow up.
+
+**Key question**
+
+> When a task is marked completed, what can the next person now confidently do?
+
+---
+
+## December 2026
+
+### From order promise to fulfilment cost
+
+[**Read the December 2026 Insight Note →**](https://github.com/ingeborgbevers-blip/StraightLine-insights-library/blob/2026-12-reporting-clarity-the-true-cost-of-fulfilment/StraightLine_Insight_Note_December_2026.pdf)
+
+December followed a customer’s promised ship date from order entry through dispatch and into the cost of fulfilling it.
+
+In the fictional case study, Sales could see 76 mounting brackets on hand for an order of 46. Earlier orders already had 34 allocated, leaving 42 free. The next receipt was due a day after the promised ship date.
+
+The first two stages follow the same 32 order lines. Twenty-five shipped in full by their promised date, two shipped in part and five had no dispatch by then. Two lines that had sufficient free stock at entry still shipped late, which gives Dispatch a reason to check open lines again before they are due.
+
+A separate, later group shows why the shipment outcome and its contribution belong in the same review. One line shipped in full and on time and ended at −£4.36 after freight and handling.
+
+Start with one open order that depends on a supplier receipt. Check what is free, which receipt covers the balance and who would tell Sales if it slips. Then follow what shipped and what remained after the recorded fulfilment costs and credits.
+
+**Key question**
+
+> If a supplier moves a receipt date today, how quickly can your team see which customer promises are affected?
+
+---
+
 ## The thread through the library
 
 The monthly notes build on each other.
@@ -240,6 +286,10 @@ The monthly notes build on each other.
 **September** looked at what happens when system logic, reporting logic and operational reality begin to diverge.
 
 **October** connected the figure to the next action: traceable evidence, clear ownership, practical working practices and staff understanding.
+
+**November** followed the report through the checks, handovers and follow-up that make completion meaningful.
+
+**December** followed a customer promise from the stock Sales could actually commit to what shipped and what it cost to fulfil.
 
 The common thread is reporting confidence.
 
